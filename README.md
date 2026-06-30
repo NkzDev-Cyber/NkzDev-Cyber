@@ -20,3 +20,9 @@ A Python project that collects user information and simulates investment ideas.
 ## 🎯 Goal
 
 Create useful tools and grow as a developer.
+
+
+#Python Developer
+#Software Developer
+#Game Developer
+#Automation Projects
